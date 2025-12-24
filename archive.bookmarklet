@@ -1,0 +1,1 @@
+javascript: (() => {window.location.href = "https://web.archive.org/web/0/" + window.location.href})();
